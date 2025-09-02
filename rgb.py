@@ -2,7 +2,7 @@ import numpy as np
 import cv2 as cv
 
 # Abre a câmera (0 = webcam padrão)
-cap = cv.VideoCapture(0)
+cap = cv.VideoCapture(1)
 
 if not cap.isOpened():
     print("Erro ao abrir a câmera.")
